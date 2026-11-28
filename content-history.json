@@ -154,6 +154,10 @@
       "2026-10-26"
     ],
     [
+      "bing:OHR.SommaroyBridge",
+      "2026-11-29"
+    ],
+    [
       "bing:OHR.StileCrossing",
       "2026-11-05"
     ],
@@ -1836,6 +1840,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-11-27T16:00:00+00:00",
         "description": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-11-29",
+      "item": {
+        "id": "bing:OHR.SommaroyBridge",
+        "title": "掠过海面",
+        "url": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-11-28T16:00:00+00:00",
+        "description": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)"
       }
     },
     {
