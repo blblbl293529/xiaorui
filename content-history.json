@@ -594,6 +594,10 @@
       "2026-11-16"
     ],
     [
+      "https://sspai.com/post/119133",
+      "2026-11-29"
+    ],
+    [
       "https://sspai.com/post/119148",
       "2026-11-16"
     ],
@@ -1258,6 +1262,19 @@
         "url": "https://sspai.com/post/119651",
         "source": "少数派",
         "publishedAt": "2026-11-28T11:30:00+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-11-29",
+      "item": {
+        "id": "https://sspai.com/post/119133",
+        "title": "ArcZip：更关心「下一步」的解压工具",
+        "url": "https://sspai.com/post/119133",
+        "source": "少数派",
+        "publishedAt": "2026-11-29T15:54:33+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
