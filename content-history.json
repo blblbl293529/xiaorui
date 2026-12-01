@@ -182,6 +182,10 @@
       "2026-11-09"
     ],
     [
+      "bing:OHR.ValettaSunrise",
+      "2026-12-02"
+    ],
+    [
       "bing:OHR.VietnamBridge",
       "2026-10-21"
     ],
@@ -1966,6 +1970,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-11-30T16:00:00+00:00",
         "description": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-02",
+      "item": {
+        "id": "bing:OHR.ValettaSunrise",
+        "title": "瓦莱塔的黎明",
+        "url": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-01T16:00:00+00:00",
+        "description": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)"
       }
     },
     {
