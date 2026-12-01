@@ -742,6 +742,10 @@
       "2026-12-01"
     ],
     [
+      "https://sspai.com/post/119848",
+      "2026-12-01"
+    ],
+    [
       "https://sspai.com/post/85735",
       "2026-11-12"
     ],
@@ -1332,11 +1336,11 @@
       "channel": "article",
       "day": "2026-12-01",
       "item": {
-        "id": "https://sspai.com/post/119006",
-        "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
-        "url": "https://sspai.com/post/119006",
+        "id": "https://sspai.com/post/119848",
+        "title": "往返日本数次，这是我的东京购物地图",
+        "url": "https://sspai.com/post/119848",
         "source": "少数派",
-        "publishedAt": "2026-12-01T10:58:45+08:00",
+        "publishedAt": "2026-12-01T15:00:00+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
