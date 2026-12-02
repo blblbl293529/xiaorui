@@ -82,6 +82,10 @@
       "2026-11-23"
     ],
     [
+      "bing:OHR.FicasBenghalensis",
+      "2026-12-03"
+    ],
+    [
       "bing:OHR.FirstFrost",
       "2026-11-15"
     ],
@@ -2012,6 +2016,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-01T16:00:00+00:00",
         "description": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-03",
+      "item": {
+        "id": "bing:OHR.FicasBenghalensis",
+        "title": "扎根历史",
+        "url": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-02T16:00:00+00:00",
+        "description": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)"
       }
     },
     {
