@@ -754,6 +754,10 @@
       "2026-12-01"
     ],
     [
+      "https://sspai.com/post/119902",
+      "2026-12-02"
+    ],
+    [
       "https://sspai.com/post/85735",
       "2026-11-12"
     ],
@@ -1349,6 +1353,19 @@
         "url": "https://sspai.com/post/119862",
         "source": "少数派",
         "publishedAt": "2026-12-01T17:08:45+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-02",
+      "item": {
+        "id": "https://sspai.com/post/119902",
+        "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+        "url": "https://sspai.com/post/119902",
+        "source": "少数派",
+        "publishedAt": "2026-12-02T08:56:16+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
