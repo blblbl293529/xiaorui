@@ -62,6 +62,10 @@
       "2026-11-24"
     ],
     [
+      "bing:OHR.CheetahLove",
+      "2026-12-04"
+    ],
+    [
       "bing:OHR.DakotaBison",
       "2026-11-07"
     ],
@@ -2058,6 +2062,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-02T16:00:00+00:00",
         "description": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-04",
+      "item": {
+        "id": "bing:OHR.CheetahLove",
+        "title": "让野外的斑点身影长存",
+        "url": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-03T16:00:00+00:00",
+        "description": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)"
       }
     },
     {
