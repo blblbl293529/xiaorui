@@ -162,6 +162,10 @@
       "2026-11-10"
     ],
     [
+      "bing:OHR.SanibelMangroves",
+      "2026-12-05"
+    ],
+    [
       "bing:OHR.SchwarzwaldAutumn",
       "2026-11-01"
     ],
@@ -2104,6 +2108,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-03T16:00:00+00:00",
         "description": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-05",
+      "item": {
+        "id": "bing:OHR.SanibelMangroves",
+        "title": "水岸边的生命",
+        "url": "https://www.bing.com/search?q=%E9%B2%8D%E6%9B%BC%E6%B5%B7%E6%BB%A9%E7%BA%A2%E6%A0%91%E6%9E%97%E8%BF%90%E6%B2%B3+%E8%90%A8%E5%B0%BC%E8%B4%9D%E5%B0%94%E5%B2%9B+%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-04T16:00:00+00:00",
+        "description": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)"
       }
     },
     {
