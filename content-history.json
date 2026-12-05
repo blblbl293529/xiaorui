@@ -50,6 +50,10 @@
       "2026-11-18"
     ],
     [
+      "bing:OHR.BlueDanube",
+      "2026-12-06"
+    ],
+    [
       "bing:OHR.BlueHK",
       "2026-11-14"
     ],
@@ -2142,6 +2146,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-04T16:00:00+00:00",
         "description": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-06",
+      "item": {
+        "id": "bing:OHR.BlueDanube",
+        "title": "童话般的全景",
+        "url": "https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-05T16:00:00+00:00",
+        "description": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)"
       }
     },
     {
