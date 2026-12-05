@@ -810,6 +810,10 @@
       "2026-12-04"
     ],
     [
+      "https://sspai.com/post/120053",
+      "2026-12-05"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -1448,6 +1452,19 @@
         "url": "https://sspai.com/post/120038",
         "source": "少数派",
         "publishedAt": "2026-12-04T18:39:05+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-05",
+      "item": {
+        "id": "https://sspai.com/post/120053",
+        "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+        "url": "https://sspai.com/post/120053",
+        "source": "少数派",
+        "publishedAt": "2026-12-05T15:57:37+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
