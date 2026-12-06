@@ -74,6 +74,10 @@
       "2026-11-07"
     ],
     [
+      "bing:OHR.DaxueY26",
+      "2026-12-07"
+    ],
+    [
       "bing:OHR.DiwaliLamps",
       "2026-11-08"
     ],
@@ -2176,6 +2180,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-05T16:00:00+00:00",
         "description": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-07",
+      "item": {
+        "id": "bing:OHR.DaxueY26",
+        "title": "冬日的静谧雪境",
+        "url": "https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-06T16:00:00+00:00",
+        "description": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
       }
     },
     {
