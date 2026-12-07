@@ -218,6 +218,10 @@
       "2026-10-23"
     ],
     [
+      "https://sspai.com/post/103701",
+      "2026-12-07"
+    ],
+    [
       "https://sspai.com/post/111065",
       "2026-11-10"
     ],
@@ -1506,11 +1510,11 @@
       "channel": "article",
       "day": "2026-12-07",
       "item": {
-        "id": "https://sspai.com/post/120108",
-        "title": "派早报：特斯拉 FSD 在中国落地",
-        "url": "https://sspai.com/post/120108",
+        "id": "https://sspai.com/post/103701",
+        "title": "LaunchOS：原生的启动台，给念旧的你",
+        "url": "https://sspai.com/post/103701",
         "source": "少数派",
-        "publishedAt": "2026-12-07T07:28:19+08:00",
+        "publishedAt": "2026-12-07T10:32:45+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
