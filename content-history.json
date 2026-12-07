@@ -126,6 +126,10 @@
       "2026-10-28"
     ],
     [
+      "bing:OHR.LaplandTree",
+      "2026-12-08"
+    ],
+    [
       "bing:OHR.MaligneFest",
       "2026-10-25"
     ],
@@ -2222,6 +2226,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-06T16:00:00+00:00",
         "description": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-08",
+      "item": {
+        "id": "bing:OHR.LaplandTree",
+        "title": "北极光之舞",
+        "url": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-07T16:00:00+00:00",
+        "description": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)"
       }
     },
     {
