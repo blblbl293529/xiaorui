@@ -70,6 +70,10 @@
       "2026-12-04"
     ],
     [
+      "bing:OHR.CheshireDeer",
+      "2026-12-10"
+    ],
+    [
       "bing:OHR.DakotaBison",
       "2026-11-07"
     ],
@@ -2314,6 +2318,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-08T16:00:00+00:00",
         "description": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-10",
+      "item": {
+        "id": "bing:OHR.CheshireDeer",
+        "title": "荒野的呼吸",
+        "url": "https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-09T16:00:00+00:00",
+        "description": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)"
       }
     },
     {
