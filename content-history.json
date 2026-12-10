@@ -366,6 +366,10 @@
       "2026-10-29"
     ],
     [
+      "https://sspai.com/post/117393",
+      "2026-12-10"
+    ],
+    [
       "https://sspai.com/post/117414",
       "2026-10-26"
     ],
@@ -1609,11 +1613,11 @@
       "channel": "article",
       "day": "2026-12-10",
       "item": {
-        "id": "https://sspai.com/post/93614",
-        "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-        "url": "https://sspai.com/post/93614",
+        "id": "https://sspai.com/post/117393",
+        "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+        "url": "https://sspai.com/post/117393",
         "source": "少数派",
-        "publishedAt": "2026-12-10T11:32:51+08:00",
+        "publishedAt": "2026-12-10T14:10:09+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
