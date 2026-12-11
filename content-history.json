@@ -898,6 +898,10 @@
       "2026-12-10"
     ],
     [
+      "https://sspai.com/post/120372",
+      "2026-12-11"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -1622,6 +1626,19 @@
         "url": "https://sspai.com/post/117393",
         "source": "少数派",
         "publishedAt": "2026-12-10T14:10:09+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-11",
+      "item": {
+        "id": "https://sspai.com/post/120372",
+        "title": "派早报：小米推出多款新品等",
+        "url": "https://sspai.com/post/120372",
+        "source": "少数派",
+        "publishedAt": "2026-12-11T08:43:14+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
