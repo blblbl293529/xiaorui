@@ -110,6 +110,10 @@
       "2026-11-15"
     ],
     [
+      "bing:OHR.FourGait",
+      "2026-12-13"
+    ],
+    [
       "bing:OHR.FrankfurtHalloween",
       "2026-10-31"
     ],
@@ -2440,6 +2444,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-11T16:00:00+00:00",
         "description": "一品红植株 (© egiadone/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-13",
+      "item": {
+        "id": "bing:OHR.FourGait",
+        "title": "身形虽小，强健坚韧",
+        "url": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-12T16:00:00+00:00",
+        "description": "夕阳下的冰岛马 (© Jude Limage/Getty Images)"
       }
     },
     {
