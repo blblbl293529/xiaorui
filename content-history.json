@@ -930,6 +930,10 @@
       "2026-12-11"
     ],
     [
+      "https://sspai.com/post/120643",
+      "2026-12-14"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -1701,6 +1705,19 @@
         "url": "https://sspai.com/post/118271",
         "source": "少数派",
         "publishedAt": "2026-12-13T10:48:46+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-14",
+      "item": {
+        "id": "https://sspai.com/post/120643",
+        "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+        "url": "https://sspai.com/post/120643",
+        "source": "少数派",
+        "publishedAt": "2026-12-14T07:31:44+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
