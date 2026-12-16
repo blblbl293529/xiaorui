@@ -526,6 +526,10 @@
       "2026-11-12"
     ],
     [
+      "https://sspai.com/post/118379",
+      "2026-12-16"
+    ],
+    [
       "https://sspai.com/post/118392",
       "2026-11-15"
     ],
@@ -1779,11 +1783,11 @@
       "channel": "article",
       "day": "2026-12-16",
       "item": {
-        "id": "https://sspai.com/post/120800",
-        "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-        "url": "https://sspai.com/post/120800",
+        "id": "https://sspai.com/post/118379",
+        "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+        "url": "https://sspai.com/post/118379",
         "source": "少数派",
-        "publishedAt": "2026-12-16T09:30:35+08:00",
+        "publishedAt": "2026-12-16T11:08:23+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
