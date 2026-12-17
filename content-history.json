@@ -982,6 +982,10 @@
       "2026-12-16"
     ],
     [
+      "https://sspai.com/post/120876",
+      "2026-12-17"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -1808,11 +1812,11 @@
       "channel": "article",
       "day": "2026-12-17",
       "item": {
-        "id": "https://sspai.com/post/94969",
-        "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-        "url": "https://sspai.com/post/94969",
+        "id": "https://sspai.com/post/120876",
+        "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+        "url": "https://sspai.com/post/120876",
         "source": "少数派",
-        "publishedAt": "2026-12-16T14:47:30+08:00",
+        "publishedAt": "2026-12-17T08:40:09+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
