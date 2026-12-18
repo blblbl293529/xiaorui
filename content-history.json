@@ -26,6 +26,10 @@
       "2026-11-13"
     ],
     [
+      "bing:OHR.Ailuropoda",
+      "2026-12-19"
+    ],
+    [
       "bing:OHR.AlpineBraies",
       "2026-11-03"
     ],
@@ -2712,6 +2716,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-17T16:00:00+00:00",
         "description": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-19",
+      "item": {
+        "id": "bing:OHR.Ailuropoda",
+        "title": "黑白相映的冬天",
+        "url": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-18T16:00:00+00:00",
+        "description": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)"
       }
     },
     {
