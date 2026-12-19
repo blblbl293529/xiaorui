@@ -1090,6 +1090,10 @@
       "2026-10-30"
     ],
     [
+      "https://sspai.com/prime/story/zhuanglesha-261219",
+      "2026-12-19"
+    ],
+    [
       "https://www.douyin.com/video/7474610097071656204",
       "2026-11-04"
     ],
@@ -1874,6 +1878,19 @@
         "url": "https://sspai.com/post/120995",
         "source": "少数派",
         "publishedAt": "2026-12-18T17:41:08+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-19",
+      "item": {
+        "id": "https://sspai.com/prime/story/zhuanglesha-261219",
+        "title": "装了啥：少数派编辑部的年度应用",
+        "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+        "source": "少数派",
+        "publishedAt": "2026-12-19T15:59:23+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
