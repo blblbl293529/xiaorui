@@ -1022,6 +1022,10 @@
       "2026-12-18"
     ],
     [
+      "https://sspai.com/post/121048",
+      "2026-12-19"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -1886,11 +1890,11 @@
       "channel": "article",
       "day": "2026-12-19",
       "item": {
-        "id": "https://sspai.com/prime/story/zhuanglesha-261219",
-        "title": "装了啥：少数派编辑部的年度应用",
-        "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+        "id": "https://sspai.com/post/121048",
+        "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+        "url": "https://sspai.com/post/121048",
         "source": "少数派",
-        "publishedAt": "2026-12-19T15:59:23+08:00",
+        "publishedAt": "2026-12-19T21:00:00+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
