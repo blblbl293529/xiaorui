@@ -158,6 +158,10 @@
       "2026-10-28"
     ],
     [
+      "bing:OHR.KunmingSolstice",
+      "2026-12-22"
+    ],
+    [
       "bing:OHR.LaplandTree",
       "2026-12-08"
     ],
@@ -2830,6 +2834,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-20T16:00:00+00:00",
         "description": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-22",
+      "item": {
+        "id": "bing:OHR.KunmingSolstice",
+        "title": "最长之夜的金色光芒",
+        "url": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-21T16:00:00+00:00",
+        "description": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)"
       }
     },
     {
