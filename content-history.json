@@ -106,6 +106,10 @@
       "2026-11-08"
     ],
     [
+      "bing:OHR.EdinburghHoliday",
+      "2026-12-23"
+    ],
+    [
       "bing:OHR.EmperorAntarctica",
       "2026-12-01"
     ],
@@ -2876,6 +2880,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-21T16:00:00+00:00",
         "description": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-23",
+      "item": {
+        "id": "bing:OHR.EdinburghHoliday",
+        "title": "披上璀璨灯饰",
+        "url": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-22T16:00:00+00:00",
+        "description": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)"
       }
     },
     {
