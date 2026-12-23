@@ -230,6 +230,10 @@
       "2026-12-05"
     ],
     [
+      "bing:OHR.SantaStockings",
+      "2026-12-24"
+    ],
+    [
       "bing:OHR.SchwarzwaldAutumn",
       "2026-11-01"
     ],
@@ -2922,6 +2926,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-22T16:00:00+00:00",
         "description": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-24",
+      "item": {
+        "id": "bing:OHR.SantaStockings",
+        "title": "圣诞节前夜",
+        "url": "https://www.bing.com/search?q=%E5%B9%B3%E5%AE%89%E5%A4%9C&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-23T16:00:00+00:00",
+        "description": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)"
       }
     },
     {
