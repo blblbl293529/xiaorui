@@ -1098,6 +1098,10 @@
       "2026-12-23"
     ],
     [
+      "https://sspai.com/post/121384",
+      "2026-12-24"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -2019,6 +2023,19 @@
         "url": "https://sspai.com/post/120381",
         "source": "少数派",
         "publishedAt": "2026-12-23T17:31:30+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-24",
+      "item": {
+        "id": "https://sspai.com/post/121384",
+        "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+        "url": "https://sspai.com/post/121384",
+        "source": "少数派",
+        "publishedAt": "2026-12-24T08:33:12+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
