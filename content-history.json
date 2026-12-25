@@ -102,6 +102,10 @@
       "2026-12-07"
     ],
     [
+      "bing:OHR.DerbyshireSnow",
+      "2026-12-26"
+    ],
+    [
       "bing:OHR.DiwaliLamps",
       "2026-11-08"
     ],
@@ -3014,6 +3018,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-24T16:00:00+00:00",
         "description": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2026-12-26",
+      "item": {
+        "id": "bing:OHR.DerbyshireSnow",
+        "title": "去户外透透气",
+        "url": "https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-25T16:00:00+00:00",
+        "description": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)"
       }
     },
     {
