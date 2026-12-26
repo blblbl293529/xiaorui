@@ -1134,6 +1134,10 @@
       "2026-12-25"
     ],
     [
+      "https://sspai.com/post/121563",
+      "2026-12-26"
+    ],
+    [
       "https://sspai.com/post/121577",
       "2026-12-25"
     ],
@@ -2085,6 +2089,19 @@
         "url": "https://sspai.com/post/121577",
         "source": "少数派",
         "publishedAt": "2026-12-25T18:03:41+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-26",
+      "item": {
+        "id": "https://sspai.com/post/121563",
+        "title": "99 元，给新的一年留一点惊喜",
+        "url": "https://sspai.com/post/121563",
+        "source": "少数派",
+        "publishedAt": "2026-12-26T12:01:08+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
