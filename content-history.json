@@ -1174,6 +1174,10 @@
       "2026-12-28"
     ],
     [
+      "https://sspai.com/post/121835",
+      "2026-12-29"
+    ],
+    [
       "https://sspai.com/post/84574",
       "2026-12-02"
     ],
@@ -2160,6 +2164,19 @@
         "url": "https://sspai.com/post/121804",
         "source": "少数派",
         "publishedAt": "2026-12-28T18:03:12+08:00",
+        "description": "来自少数派的最新文章，点击前往来源阅读全文。",
+        "imageUrl": ""
+      }
+    },
+    {
+      "channel": "article",
+      "day": "2026-12-29",
+      "item": {
+        "id": "https://sspai.com/post/121835",
+        "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+        "url": "https://sspai.com/post/121835",
+        "source": "少数派",
+        "publishedAt": "2026-12-29T08:26:12+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
