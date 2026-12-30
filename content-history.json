@@ -1162,6 +1162,10 @@
       "2026-12-25"
     ],
     [
+      "https://sspai.com/post/121562",
+      "2026-12-30"
+    ],
+    [
       "https://sspai.com/post/121563",
       "2026-12-26"
     ],
@@ -2205,11 +2209,11 @@
       "channel": "article",
       "day": "2026-12-30",
       "item": {
-        "id": "https://sspai.com/post/121914",
-        "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-        "url": "https://sspai.com/post/121914",
+        "id": "https://sspai.com/post/121562",
+        "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+        "url": "https://sspai.com/post/121562",
         "source": "少数派",
-        "publishedAt": "2026-12-30T07:54:14+08:00",
+        "publishedAt": "2026-12-30T10:13:39+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
