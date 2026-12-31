@@ -294,6 +294,10 @@
       "2026-11-17"
     ],
     [
+      "bing:OHR.TreeLions",
+      "2027-01-01"
+    ],
+    [
       "bing:OHR.TrianaSpain",
       "2026-11-09"
     ],
@@ -3270,6 +3274,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2026-12-30T16:00:00+00:00",
         "description": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2027-01-01",
+      "item": {
+        "id": "bing:OHR.TreeLions",
+        "title": "新年小憩",
+        "url": "https://www.bing.com/search?q=%E5%85%83%E6%97%A6&form=hpcapt&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2026-12-31T16:00:00+00:00",
+        "description": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)"
       }
     },
     {
