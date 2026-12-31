@@ -1202,6 +1202,10 @@
       "2026-12-29"
     ],
     [
+      "https://sspai.com/post/121822",
+      "2026-12-31"
+    ],
+    [
       "https://sspai.com/post/121835",
       "2026-12-29"
     ],
@@ -2242,11 +2246,11 @@
       "channel": "article",
       "day": "2026-12-31",
       "item": {
-        "id": "https://sspai.com/post/121983",
-        "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-        "url": "https://sspai.com/post/121983",
+        "id": "https://sspai.com/post/121822",
+        "title": "城市漫游指南：在神户、在山与海之间散步",
+        "url": "https://sspai.com/post/121822",
         "source": "少数派",
-        "publishedAt": "2026-12-31T08:41:56+08:00",
+        "publishedAt": "2026-12-31T11:04:55+08:00",
         "description": "来自少数派的最新文章，点击前往来源阅读全文。",
         "imageUrl": ""
       }
