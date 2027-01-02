@@ -158,6 +158,10 @@
       "2026-11-16"
     ],
     [
+      "bing:OHR.GoldenKing",
+      "2027-01-03"
+    ],
+    [
       "bing:OHR.GreenlandAurora",
       "2026-12-27"
     ],
@@ -3338,6 +3342,19 @@
         "source": "必应每日壁纸",
         "publishedAt": "2027-01-01T16:00:00+00:00",
         "description": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)"
+      }
+    },
+    {
+      "channel": "photo",
+      "day": "2027-01-03",
+      "item": {
+        "id": "bing:OHR.GoldenKing",
+        "title": "重见天日",
+        "url": "https://www.bing.com/search?q=%E6%8F%AD%E5%BC%80%E5%8F%A4%E5%9F%83%E5%8F%8A%E6%B3%95%E8%80%81%E5%9B%BE%E5%9D%A6%E5%8D%A1%E8%92%99%E7%9A%84%E9%BB%84%E9%87%91%E6%A3%BA%E6%A4%81&mkt=zh-cn",
+        "imageUrl": "https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "source": "必应每日壁纸",
+        "publishedAt": "2027-01-02T16:00:00+00:00",
+        "description": "图坦卡蒙金棺展件，大埃及博物馆，吉萨，埃及 (© Mohamed el-Shahed/Getty Images)"
       }
     },
     {
